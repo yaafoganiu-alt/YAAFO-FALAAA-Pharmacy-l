@@ -1,0 +1,27 @@
+# YAAFO FALAAA Pharmacy — Web & Inventory Management System
+
+**Location:** Natinga, Garu, Upper East Region, Ghana  
+**Opening Hours:** Monday – Sunday, 8:00 AM – 10:00 PM  
+**Phone / WhatsApp:** +233 54 868 3017 (`0548683017`)  
+**Developer:** YAAFO FALAAA (`yaafoganiu@gmail.com`)
+
+## Overview
+A complete, responsive pharmacy storefront and inventory management system designed in a clean medical blue-and-white theme for **YAAFO FALAAA Pharmacy** in Natinga, Garu.
+
+## Key Features
+- **Medication Catalog:** Live search and category filtering (*Pain & Fever, Antimalarials, Antibiotics, Vitamins, First Aid*) with real-time stock counts in **GHS**.
+- **Garu & Surrounding Delivery Zones:** Built-in delivery fee calculation for *Natinga Pickup, Garu Township, Tempane, Bugri, Denugu,* and *Woriyanga*.
+- **Printable Receipts & WhatsApp Checkout:** Generates unique customer receipts (`YF-...`) and sends formatted order summaries directly to WhatsApp (`0548683017`).
+- **Telepharmacy & Clinical Services:** Online prescription upload and booking for WhatsApp Video/Voice consultations, Malaria RDT testing, Blood Pressure, and Blood Sugar checks.
+- **Staff Admin Portal:** Password-protected dashboard (`admin` / `admin123`) to add new medications, restock inventory, track expiry dates, and mark orders as delivered.
+- **Dual-Mode Database:** Runs standalone on GitHub Pages via browser `localStorage` or connects to `PharmacyProductionServer.java` + MySQL (`schema.sql`) locally.
+
+## Local Java + MySQL Setup
+1. Import `schema.sql` into MySQL (phpMyAdmin or MySQL Workbench).
+2. Place `mysql-connector-j-8.0.33.jar` in the same folder as `PharmacyProductionServer.java`.
+3. Compile and run:
+   ```bash
+   javac -cp ".;mysql-connector-j-8.0.33.jar" PharmacyProductionServer.java
+   java -cp ".;mysql-connector-j-8.0.33.jar" PharmacyProductionServer
+   ```
+4. Open `http://localhost:8080` in your browser.
